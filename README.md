@@ -23,27 +23,6 @@ This enables cross-mint payments **without Lightning transactions** and with **a
 - **Multi-Mint Support**: Manages liquidity across multiple mints
 - **Production-Ready**: HTTP API, database persistence, metrics, and Docker support
 
-## Project Status
-
-🚀 **Production Implementation Complete!**
-
-**Core Features**:
-- [x] Schnorr adaptor signatures (schnorr_fun)
-- [x] CDK integration for P2PK tokens and wallets
-- [x] Async liquidity management across multiple mints
-- [x] Swap coordinator with adaptor signatures
-- [x] Main broker service ("Charlie")
-- [x] HTTP/REST API (axum framework)
-- [x] Database persistence (SQLite)
-- [x] Metrics and monitoring
-- [x] Comprehensive test suite
-- [x] Docker deployment
-
-**Next Steps** (Phase 4+):
-- [ ] Nostr service announcements and discovery
-- [ ] gRPC API
-- [ ] Advanced security features (rate limiting, auth)
-- [ ] Multi-hop swaps
 
 ## Quick Start
 
